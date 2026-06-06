@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Instagram/static/css/main.469ddee4.css",
+    "main.js": "/Instagram/static/js/main.0291aa3f.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/Instagram/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/pngwing.com.png": "/Instagram/static/media/pngwing.com.fe5e3befab63b6368e2e.png",
+    "index.html": "/Instagram/index.html",
+    "main.469ddee4.css.map": "/Instagram/static/css/main.469ddee4.css.map",
+    "main.0291aa3f.js.map": "/Instagram/static/js/main.0291aa3f.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/Instagram/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.469ddee4.css",
+    "static/js/main.0291aa3f.js"
+  ]
+}
